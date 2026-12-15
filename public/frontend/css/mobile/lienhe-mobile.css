@@ -1,0 +1,453 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+}
+header {
+    display: none;
+}
+.headermobile {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 98;
+    opacity: 1;
+    background-color: white;
+}
+.headermobile ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 60px;
+    margin: 0;
+    padding: 0;
+}
+.headermobile ul li {
+    margin: 0 10px;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+.headermobile ul li i {
+    font-size: 23px;
+    cursor: pointer;
+}
+.headermobile ul a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    border-radius: 20px;
+    padding: 8px 15px;
+    background-color: #01aa90;
+    border: none;
+}
+.headermobile .icon_user {
+    width: 10%;
+    height: 100%;
+}
+
+.headermobile .icon_user i {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    padding-right: 20px;
+    align-items: center;
+}
+
+.headermobile .user {
+    position: absolute;
+    top: 120%;
+    right: 0;
+    z-index: 99;
+    width: 150px;
+    height: max-content;
+    background-color: whitesmoke;
+    border: 1px solid #ddd;
+    border-top: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, visibility 0s 0.2s, top 0.2s ease;
+}
+.headermobile .icon_user:hover + .user,
+.user:hover {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.2s ease, top 0.2s ease;
+    top: 100%;
+}
+.headermobile .icon_user:hover i {
+    color: #01aa90;
+}
+.headermobile .user ul {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+.headermobile .user ul li {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid rgba(56, 56, 56, 0.534);
+}
+.headermobile .user ul li p {
+    font-weight: 600;
+    opacity: 0.7;
+    font-size: 13px;
+}
+.headermobile .user ul li:first-child {
+    height: 30px;
+}
+.headermobile .user ul li a {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0;
+    color: black;
+    background-color: whitesmoke;
+    opacity: 0.7;
+    font-weight: 500;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.headermobile .user ul li form {
+    width: 100%;
+}
+.headermobile .user ul li form button {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0;
+    border: none;
+    color: black;
+    opacity: 0.7;
+    font-weight: 500;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.headermobile .user ul li a:hover {
+    background-color: #01aa90;
+    color: white;
+}
+.headermobile .user ul li form button:hover {
+    background-color: #01aa90;
+    color: white;
+}
+.headermobile .menu {
+    position: fixed;
+    top: 0;
+    width: 0;
+    height: 1200px;
+    z-index: 99;
+    background-color: white;
+    overflow: hidden;
+}
+.headermobile .menu .menutop {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 7%;
+    align-items: center;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.223);
+    padding: 0 15px;
+}
+.menu .menubot {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin-top: 10px;
+    width: 100%;
+    height: 85%;
+    border-bottom: 1px solid black;
+}
+.menu .menubot div {
+    margin: 20px 10px;
+    font-size: 20px;
+}
+
+.menu .menubot div a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.menu .menubot div a:hover {
+    color: #01aa90;
+    transition: 0.2s ease;
+}
+.menu .menutop i {
+    cursor: pointer;
+    font-size: 22px;
+}
+.menu .menubot .banmuondidau div {
+    display: none;
+    margin: 0;
+    margin-top: 20px;
+}
+.menu .menubot .banmuondidau div a {
+    font-weight: 100;
+}
+.body {
+    margin-top: 20%;
+    width: 100%;
+    height: 1500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.left {
+    width: 100%;
+    height: 50%;
+}
+.right {
+    width: 100%;
+    height: 50%;
+}
+.right img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.thongtin {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    top: 0;
+    left: 0%;
+}
+.thongtin h2 {
+    position: absolute;
+}
+.thongtin i {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+.thongtin i:nth-child(2) {
+    top: 7%;
+    left: 2%;
+}
+.thongtin i:nth-child(3) {
+    top: 7%;
+    right: 30%;
+}
+.thongtin i:nth-child(4) {
+    left: 2%;
+    top: 25%;
+}
+.thongtin i:nth-child(5) {
+    top: 25%;
+    right: 30%;
+}
+.thongtin p {
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+}
+.thongtin span {
+    position: absolute;
+}
+.thongtin p:nth-child(6) {
+    top: 7%;
+    left: 10%;
+}
+.thongtin p:nth-child(7) {
+    top: 7%;
+    left: 72%;
+}
+.thongtin p:nth-child(8) {
+    top: 25%;
+    left: 10%;
+}
+.thongtin p:nth-child(9) {
+    top: 25%;
+    left: 72%;
+}
+.thongtin span:nth-child(10) {
+    top: 11%;
+    left: 10%;
+}
+.thongtin span:nth-child(11) {
+    top: 11%;
+    left: 72%;
+}
+.thongtin span:nth-child(12) {
+    top: 29%;
+    left: 10%;
+}
+.thongtin span:nth-child(13) {
+    top: 29%;
+    left: 72%;
+}
+.thongtin h2:nth-child(14) {
+    top: 35%;
+}
+.thongtin input {
+    padding-left: 15px;
+    position: absolute;
+    width: 48%;
+    height: 45px;
+    border: 1px solid rgb(190, 181, 181);
+    outline: none;
+}
+.thongtin input[placeholder="Tên của bạn"] {
+    width: 100%;
+}
+
+.thongtin input:nth-child(15) {
+    top: 42%;
+}
+.thongtin input:nth-child(16) {
+    top: 52%;
+}
+.thongtin input:nth-child(17) {
+    top: 52%;
+    right: 0;
+}
+.thongtin textarea {
+    position: absolute;
+    width: 100%;
+    height: 170px;
+    top: 62%;
+    border: 1px solid rgb(190, 181, 181);
+    padding: 15px;
+    outline: none;
+}
+.thongtin a {
+    position: absolute;
+    text-decoration: none;
+    height: auto;
+    padding: 11px 15px;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    background-color: #01aa90;
+    top: 88%;
+    font-size: 15px;
+}
+.footer_tablet {
+    display: none;
+}
+.footer {
+    margin-top: 50px;
+    background-color: #b4f8e457;
+    width: 100%;
+    height: 800px;
+}
+.footer .row {
+    display: flex;
+    flex-direction: column;
+}
+.footer .row .column {
+    margin-top: 40px;
+    width: 100%;
+    padding-left: 20px;
+}
+
+.footer .desc {
+    margin-top: 10px;
+    color: black;
+    opacity: 0.6;
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.footer h3 {
+    font-size: 25px;
+    color: black;
+}
+
+.footer .list li {
+    margin-top: 15px;
+    font-size: 20px;
+}
+.footer .list li a {
+    position: relative;
+    color: black;
+}
+.footer .column:nth-child(2) .list li a i,
+.footer .column:nth-child(3) .list li a i {
+    font-size: 12px;
+}
+.footer .column:nth-child(2) .list li a:hover,
+.footer .column:nth-child(3) .list li a:hover {
+    border-bottom: 1px solid black;
+}
+.footer strong {
+    color: black;
+}
+.footer span {
+    color: black;
+}
+.footer ul {
+    list-style: none;
+}
+.footer .social {
+    margin-left: 0;
+}
+
+.social ul {
+    display: flex;
+    flex-direction: row;
+}
+.social ul li {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    margin-right: 10px;
+    margin-top: 15px;
+}
+.social a {
+    width: 100%;
+    height: 100%;
+    font-size: 1.8em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.social a i {
+    font-size: 30px;
+    opacity: 0.7;
+    z-index: 2;
+    color: black;
+}
+.social ul li a:hover i {
+    color: white;
+    opacity: 1;
+}
+.social ul li:nth-child(1):hover {
+    background-color: black;
+    border: none;
+}
+.social ul li:nth-child(2):hover {
+    background-color: #1877f2;
+    border: none;
+}
+.social ul li:nth-child(3):hover {
+    background-color: #e4405f;
+    border: none;
+}
+.social ul li:nth-child(4):hover {
+    background-color: black;
+    border: none;
+}

@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #01aa90;
+  background: linear-gradient(to right, #e2e2e2, #01aa919c);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+}
+.container {
+  background-color: white;
+  border-radius: 30px;
+  box-shadow: 0 5px 15px rgb(0, 0, 0, 0.35);
+  position: relative;
+  overflow: hidden;
+  width: 768px;
+  max-width: 100%;
+  min-height: 350px;
+}
+.img_top {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 46%;
+  height: 20%;
+  filter: sepia(100%) hue-rotate(90deg) saturate(700%) brightness(200%)
+    contrast(150%);
+}
+
+.img_bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 46%;
+  height: 20%;
+  z-index: 2;
+  filter: sepia(100%) hue-rotate(90deg) saturate(700%) brightness(200%)
+    contrast(150%);
+}
+.container p {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.3px;
+  margin: 20px 0;
+}
+
+.container a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 15px;
+  margin: 15px 0 10px;
+}
+.container a:hover {
+  color: black;
+}
+.container .left {
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+}
+.container .left img {
+  width: 100%;
+}
+
+.container .right {
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  left: 50%;
+  top: 0;
+  display: flex;
+  justify-content: center;
+}
+.container .right p {
+  font-size: 30px;
+  line-height: 20px;
+  letter-spacing: 0.3px;
+  margin: 20px 0;
+  position: absolute;
+  top: 25%;
+}
+.container .right form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  position: absolute;
+  top: 45%;
+}
+.container .right form input[type="submit"] {
+  background-color: #01aa90;
+  color: #fff;
+  border: none;
+  font-size: 12px;
+  padding: 10px 0;
+  width: 73%;
+  border-radius: 8px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-top: 20px;
+  cursor: pointer;
+}
+.container .right input[type="email"] {
+  border: none;
+  margin: 0;
+  padding: 10px 0px;
+  font-size: 15px;
+  width: 100%;
+  outline: none;
+  border-bottom: 2px solid #01aa90;
+  border-radius: 0;
+  width: 73%;
+}
+.container .right input[type="email"]::placeholder {
+  opacity: 0.4;
+}
+.container .right label {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+  width: 100%;
+  padding-left: 0;
+  position: relative;
+  font-weight: bold;
+  left: 13%;
+}

@@ -1,0 +1,656 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.headermobile {
+    display: none;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: max-content;
+    z-index: 99;
+    opacity: 1;
+    transition: opacity 0.7s, transform 0.5s;
+    transform: translateY(0);
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.header_top {
+    position: relative;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: whitesmoke;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.header_top div {
+    position: absolute;
+}
+.header_top div h1 {
+    font-size: 40px;
+    margin: 0;
+}
+.header_top div:nth-child(1) {
+    width: 10%;
+    left: 2%;
+    bottom: 15%;
+}
+.header_top div input[type="search"] {
+    border: none;
+    border-bottom: 1px solid rgb(156, 154, 154);
+    outline: none;
+    color: #333;
+    font-size: 1rem;
+    width: 100%;
+    height: 100%;
+    padding-bottom: 5px;
+    background-color: whitesmoke;
+}
+
+.header_top div:nth-child(2) {
+    width: 20%;
+    left: 17%;
+    bottom: 25%;
+}
+.header_top div:nth-child(2) i {
+    position: absolute;
+    transform: translateX(-30px);
+    bottom: 20%;
+    font-size: 25px;
+}
+.header_top div:nth-child(3) {
+    width: 50%;
+    height: 100%;
+    left: 37%;
+}
+
+.header_top a {
+    position: absolute;
+    height: auto;
+    padding: 11px 20px;
+    color: white;
+    border-radius: 20px;
+    border: none;
+}
+
+#dangnhap {
+    background-color: #01aa90;
+    color: white;
+    right: 4%;
+}
+
+.header_top .header-menubar ul {
+    list-style-type: none;
+    margin-top: 22px;
+    padding: 0;
+    display: flex;
+}
+
+.header_top .header-menubar li {
+    margin: 0 10px;
+    padding: 0 50px;
+    font-weight: 600;
+}
+
+.header_top .header-menubar li:nth-child(3) {
+    margin-left: 64px;
+}
+
+.header_top .header-menubar li:nth-child(5) {
+    margin-left: -35px;
+}
+.header_top .header-menubar li:nth-child(6) {
+    margin-left: -20px;
+}
+
+.header_top .header-menubar li a {
+    display: block;
+    color: rgba(0, 0, 0, 0.567);
+    text-align: center;
+    padding: 10px 14px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.header_top .header-menubar li a:hover {
+    background-color: #01aa90;
+    color: #fff;
+}
+.header_top .header-menubar li .dropbtn i {
+    margin-left: 5px;
+    transition: transform 0.5s ease;
+}
+
+.header_top .header-menubar .dropdown-content {
+    position: absolute;
+    top: 80px;
+    height: 0;
+    width: 210px;
+    overflow: hidden;
+    z-index: 1;
+    transition: height 0.5s ease;
+}
+
+.header_top .header-menubar .dropdown-content a {
+    color: rgba(0, 0, 0, 0.567);
+    background-color: whitesmoke;
+    padding: 12px 16px;
+    text-decoration: none;
+    position: relative;
+    display: block;
+    text-align: left;
+    transform: translateX(50px);
+    border-radius: 0 !important;
+    box-shadow: 0 7px 6px rgba(0, 0, 0, 0.3);
+}
+
+.header_top .header-menubar .dropdown-content a:hover {
+    background-color: #01aa90;
+}
+
+.header_top .header-menubar .fa-chevron-up {
+    font-size: small;
+}
+.header_top .icon_user {
+    position: absolute;
+    color: rgba(0, 0, 0, 0.567);
+    right: 0;
+    top: 0;
+    width: 220px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+}
+.header_top .icon_user i {
+    border-left: 1px solid rgba(0, 0, 0, 0.258);
+    width: 100%;
+    height: 35%;
+    display: flex;
+    padding-left: 15px;
+    align-items: center;
+}
+
+.header_top .user {
+    position: absolute;
+    top: 120%;
+    right: 3%;
+    z-index: 99;
+    width: 175px;
+    height: max-content;
+    background-color: whitesmoke;
+    border: 1px solid #ddd;
+    border-top: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, visibility 0s 0.2s, top 0.2s ease;
+}
+.header_top .icon_user:hover + .user,
+.user:hover {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.2s ease, top 0.2s ease;
+    top: 100%;
+}
+.header_top .icon_user:hover i {
+    color: #01aa90;
+}
+.header_top .user ul {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+.header_top .user ul li {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid rgba(124, 123, 123, 0.167);
+}
+.header_top .user ul li p {
+    font-weight: 600;
+    opacity: 0.7;
+}
+.header_top .user ul li:first-child {
+    height: 30px;
+}
+.header_top .user ul li a {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0;
+    color: black;
+    opacity: 0.7;
+    font-weight: 500;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.header_top .user ul li form {
+    width: 100%;
+}
+.header_top .user ul li form button {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0;
+    border: none;
+    color: black;
+    opacity: 0.7;
+    font-weight: 500;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.header_top .user ul li a:hover {
+    background-color: #01aa90;
+    color: white;
+}
+.header_top .user ul li form button:hover {
+    background-color: #01aa90;
+    color: white;
+}
+
+.banner {
+    width: 100%;
+    height: 100px;
+    position: relative;
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    background-image: url("./../img/hinh-nen-power-point-mau-xanh-la_111223837.jpg");
+    width: 100%;
+    height: 700px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container .info {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgb(0, 0, 0, 0.35);
+    position: relative;
+    overflow: hidden;
+    width: 1170px;
+    max-width: 100%;
+    height: max-content;
+    transition: height 0.5s ease;
+}
+.container .info h2 {
+    width: 100%;
+    margin-top: 30px;
+    padding: 0 70px;
+}
+
+.container .info .item1 {
+    margin-top: 30px;
+    padding: 0 70px 20px;
+    height: max-content;
+    border-image: linear-gradient(
+            to right,
+            transparent,
+            #b92b27,
+            #1565c0,
+            transparent
+        )
+        1;
+    border-bottom: 1px dashed;
+    transition: height 0.5s ease;
+    transition: max-height 0.5s ease;
+
+    position: relative;
+    overflow: hidden;
+}
+.container .info p {
+    padding-bottom: 5px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.container .info form {
+    display: flex;
+    flex-direction: column;
+}
+#result {
+    width: 100%;
+    height: 10px;
+    color: red;
+    font-size: 18px;
+    font-weight: bold;
+}
+.container .info form input {
+    background-color: #eee;
+    border: none;
+    margin: 10px 0;
+    height: 50px;
+    padding: 10px 15px;
+    font-size: 15px;
+    border-radius: 5px;
+    width: 100%;
+    outline: none;
+    opacity: 0.6;
+}
+.container .info form button {
+    background-color: #00a98f;
+    color: #fff;
+    font-size: 15px;
+    padding: 13px 0px;
+    width: 100px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-top: 20px;
+    cursor: pointer;
+}
+/* .container .info form a {
+    background-color: #00a98f;
+    color: #fff;
+    font-size: 15px;
+    padding: 13px 0px;
+    width: 150px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    top: 86.8%;
+    left: 15%;
+} */
+.footer_tablet {
+    display: none;
+}
+.footer {
+    background-color: #b4f8e457;
+    width: 100%;
+    height: 320px;
+}
+.footer .row {
+    display: flex;
+    justify-content: center;
+}
+.footer .row .column {
+    margin: 50px;
+
+    width: max-content;
+}
+
+.footer h3 {
+    font-size: 25px;
+    color: black;
+}
+
+.footer .list li {
+    margin-top: 15px;
+    font-size: 20px;
+}
+.footer .list li a {
+    position: relative;
+    color: black;
+}
+
+.footer .column:nth-child(2) .list li a:hover,
+.footer .column:nth-child(3) .list li a:hover {
+    border-bottom: 1px solid black;
+}
+
+.footer ul {
+    list-style: none;
+}
+
+.social ul {
+    display: flex;
+}
+.social ul li {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    margin-right: 10px;
+    margin-top: 15px;
+}
+.social a {
+    width: 100%;
+    height: 100%;
+    font-size: 1.8em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.social a i {
+    font-size: 30px;
+    opacity: 0.7;
+    z-index: 2;
+}
+.social ul li a:hover i {
+    color: white;
+    opacity: 1;
+}
+.social ul li:nth-child(1):hover {
+    background-color: black;
+    border: none;
+}
+.social ul li:nth-child(2):hover {
+    background-color: #1877f2;
+    border: none;
+}
+.social ul li:nth-child(3):hover {
+    background-color: #e4405f;
+    border: none;
+}
+.social ul li:nth-child(4):hover {
+    background-color: black;
+    border: none;
+}
+.my-account-page .panel .account-title label {
+    cursor: pointer;
+    display: block;
+    margin: 0;
+    padding: 5px 10px;
+    border: 1px solid #ffffff;
+    text-transform: uppercase;
+}
+.my-account-page .bulling-title h5 {
+    border-bottom: 1px solid #fffcfc;
+    padding: 10px 0;
+}
+.my-account-page .panel .single-log-info {
+    border-top: 0;
+    padding: 10px 0px;
+}
+.my-account-page .prayment-dsc span,
+.my-right-side a {
+    background: #fe5858 none repeat scroll 0 0;
+    border-radius: 5px;
+    color: #fff;
+    display: block;
+    font-size: 17px;
+    margin-top: 10px;
+    padding: 10px;
+}
+.my-account-page .prament-area .submit-text {
+    padding: 0 0 10px;
+}
+.my-account-page .red-color {
+    color: #f13340;
+}
+*/ .my-account-page .single-log-info .input-text textarea {
+    height: auto;
+}
+.my-account-page .prayment-dsc,
+.blog-style .l-blog-text .banner a img {
+    width: 100%;
+}
+.my-account-page .account-title.collapse label {
+    color: #fe5858;
+}
+.my-account-page select {
+    width: 100%;
+}
+.my-account-page .sing-checkbox label:first-child,
+.my-account-page .panel-group {
+    margin-bottom: 0;
+}
+.my-account-page .social-label {
+    display: block;
+}
+.my-account-page .mr-mrs label input {
+    margin-right: 2px;
+}
+.my-account-page .custom-input input,
+.my-account-page .custom-input textarea {
+    margin-bottom: 10px;
+}
+.my-account-page li.panel {
+    display: block;
+    float: none;
+    color: white;
+}
+
+.padding60,
+.order-no ul li,
+.complete-title > p,
+.pages .custom-select option,
+.input-mail > input,
+.product-details .custom-mess textarea,
+.contact-details {
+    background: #fff;
+}
+.log-title > h3 {
+    font-size: 20px;
+    font-weight: 800;
+}
+.panel-group .panel {
+    border-radius: 0px;
+    box-shadow: none;
+    color: white;
+}
+.panel-group,
+.related-post li {
+    margin-bottom: 0;
+    color: white;
+}
+/* .brands-select li:last-child,.brands-select li a:last-child ,.size-select a:last-child,.range-slider input#amount,.panel-group .panel {
+    border: 0 none;
+}.main-input .custom-input input,.custom-select select,.checkout .panel-group li{margin-bottom:15px;}
+.items-dsc > p,.list-text > h5 del,.single-contact i,.reviews-tab a,.size-drop .btn.dropdown-toggle,.size-drop .dropdown-menu > li > a ,.size-drop .btn,.custom-input input ,.main-input .custom-select select ,.list-text > span ,.nav-view > li > a,.sort-by{
+    color: #999;
+}table thead tr th,table td .submit-text > a,table tbody i.mdi-close,table tbody .plus-minus a, table tbody .plus-minus input,.custom-input input,.order-complete table thead tr td,.checkout table thead tr td{
+    background: #f5f5f5 none repeat scroll 0 0;
+  } */
+.custom-input input {
+    border: none;
+    line-height: 40px;
+    padding: 0 20px;
+    width: 100%;
+}
+.custom-input.post-state {
+    padding-top: 92px;
+}
+.pages .cart-form-text table tbody tr th,
+.pages .cart-form-text table tbody tr td,
+.cart-form-text tfoot tr th,
+.cart-form-text tfoot tr td {
+    font-weight: 600;
+}
+.main-input .custom-input input,
+.custom-select select,
+.checkout .panel-group li {
+    margin-bottom: 15px;
+}
+select {
+    -moz-appearance: none;
+    -webkit-appearance: none;
+}
+.custom-select {
+    position: relative;
+}
+.main-input .custom-select select {
+    border: 0 none;
+    border-radius: 0;
+    padding: 0 20px;
+    width: 100%;
+    box-shadow: none;
+    height: 40px;
+    line-height: 40px;
+}
+.login-page .custom-input > p {
+    margin-bottom: 20px;
+}
+.section {
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #fffefe;
+    border-radius: 5px;
+}
+/* CSS cho hiệu ứng trượt */
+.panel-collapse {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+}
+
+.panel-collapse.in {
+    max-height: 500px;
+}
+
+/* Section styling */
+.section-padding {
+    padding: 20px;
+    background-color: white;
+
+    border-radius: 5px;
+}
+
+/* Title styling */
+.account-title {
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.account-title label {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    color: #000;
+}
+
+input[type="radio"] {
+    margin-right: 10px;
+}
+
+/* Form inputs */
+.custom-input input[type="text"],
+.custom-input input[type="email"],
+.custom-input input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
